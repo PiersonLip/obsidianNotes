@@ -5379,6 +5379,33 @@
         "charCountStart": 1868,
         "changes": [],
         "id": 338
+      },
+      {
+        "date": "2026-12-10",
+        "filePath": "Class Notes/Stat207/Lecture1.md",
+        "wordCountStart": 2,
+        "charCountStart": 21,
+        "changes": [],
+        "id": 339
+      },
+      {
+        "date": "2026-12-10",
+        "filePath": "Class Notes/Stat207/Regularized Regression.md",
+        "wordCountStart": 0,
+        "charCountStart": 0,
+        "changes": [
+          {
+            "timeKey": "22:25",
+            "w": 2,
+            "c": 21
+          },
+          {
+            "timeKey": "22:30",
+            "w": 23,
+            "c": 181
+          }
+        ],
+        "id": 340
       }
     ]
   }

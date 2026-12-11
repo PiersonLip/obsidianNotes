@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dashboard/Home.md",
+                "file": "Class Notes/Stat207/Regularized Regression.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "Regularized Regression"
             }
           }
         ]
@@ -278,8 +278,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Research/Paper Notes/Isolated Black Holes in the Milky Way (luIsolatedBlackHoles2025).md",
+    "Class Notes/Stat207/Lecture1.md",
+    "Class Notes/Stat207/Regularized Regression.md",
     "Dashboard/Home.md",
+    "Research/Paper Notes/Isolated Black Holes in the Milky Way (luIsolatedBlackHoles2025).md",
     "Dashboard/_cache/apod-2026-11-23.json",
     "Astronomy/General Notes/Confidence Bands.md",
     "Astronomy/General Notes/gravitational lensing.md",
@@ -297,7 +299,6 @@
     "Class Notes/Class Notes",
     "Astronomy/Astronomy Useful Conversions.md",
     "Dashboard/_cache/apod-2026-09-03.json",
-    "Class Notes/Stat207/Lecture1.md",
     "Class Notes/Stat207",
     "Dashboard/_cache/apod-2026-08-25.json",
     "Spotify TUI.md",
@@ -312,7 +313,6 @@
     "Equations/Superposition Principle.md",
     "Equations/Mean Free Path.md",
     "Equations/Change in Potential in Non-Static Field.md",
-    "Equations/Change in Potential in Constant E Field.md",
     "Attachments/physics212-discussion-d4-1.png",
     "Attachments/physics212-discussion-week-2-3.png",
     "Attachments/physics212-discussion-week-2-2.png",

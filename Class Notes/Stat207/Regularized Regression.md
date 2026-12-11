@@ -30,3 +30,9 @@ Mix of both
 - Want feature selection, **high correlation** among predictors → **Elastic Net**
 
 **Step 4 — Choose λ via cross-validation:** Pick the λ with the **highest mean test-fold R²**
+
+## Python implemenation 
+--- 
+Before fitting a regularized regression we most normalize everything. Specifically to having a mean of 0 with a std of 1.
+
+We do this with the function StandardScaler()

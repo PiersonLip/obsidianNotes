@@ -90987,7 +90987,7 @@
       "path": "Class Notes/Stat207/Regularized Regression.md",
       "providerId": "local-fallback",
       "modelId": "local-fallback:hash-384:v1",
-      "mtime": 1796964434613,
+      "mtime": 1796964814258,
       "sourceText": "Regularized Regression\nRegularized Regression --- A fitted model which is very similar to linear regression, however it adds a penalty term which helps prevent over-fitting. Penalties --- Ridge λ · Σβ² Shrinks coefficients, but keeps all variables LASSO λ · Σ\\|β\\| Shrinks coefficents, but can shrink...",
       "summary": "Regularized Regression --- A fitted model which is very similar to linear regression, however it adds a penalty term which helps prevent over-fitting. Penalties --- Ridge λ · Σβ² Shrinks coefficients, but keeps all variables LASSO λ · Σ\\|β\\| Shrinks coefficents, but can shrink...",
       "embedding": [
@@ -91376,7 +91376,7 @@
         0.12234449004030198,
         0
       ],
-      "updatedAt": 1796964439825
+      "updatedAt": 1796964818378
     }
   },
   "vaultAnalysisSnapshot": null,

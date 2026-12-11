@@ -5421,6 +5421,20 @@
           }
         ],
         "id": 340
+      },
+      {
+        "date": "2026-12-10",
+        "filePath": "Class Notes/Stat207/K-Fold Cross-Validation.md",
+        "wordCountStart": 0,
+        "charCountStart": 0,
+        "changes": [
+          {
+            "timeKey": "22:55",
+            "w": 20,
+            "c": 135
+          }
+        ],
+        "id": 341
       }
     ]
   }

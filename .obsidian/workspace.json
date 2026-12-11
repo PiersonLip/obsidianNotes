@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Class Notes/Stat207/Regularized Regression.md",
+                "file": "Class Notes/Stat207/K-Fold Cross-Validation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Regularized Regression"
+              "title": "K-Fold Cross-Validation"
             }
           }
         ]
@@ -278,8 +278,9 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Class Notes/Stat207/Lecture1.md",
     "Class Notes/Stat207/Regularized Regression.md",
+    "Class Notes/Stat207/K-Fold Cross-Validation.md",
+    "Class Notes/Stat207/Lecture1.md",
     "Dashboard/Home.md",
     "Research/Paper Notes/Isolated Black Holes in the Milky Way (luIsolatedBlackHoles2025).md",
     "Dashboard/_cache/apod-2026-11-23.json",
@@ -312,7 +313,6 @@
     "Equations/Electric Field.md",
     "Equations/Superposition Principle.md",
     "Equations/Mean Free Path.md",
-    "Equations/Change in Potential in Non-Static Field.md",
     "Attachments/physics212-discussion-d4-1.png",
     "Attachments/physics212-discussion-week-2-3.png",
     "Attachments/physics212-discussion-week-2-2.png",

@@ -16,6 +16,8 @@ Shrinks coefficents, but can shrink *some to zero*, which means that it has feat
 ### Elastic Net 
 Mix of both
 
+**Lambda is a penalty strength variable**
+
 ## Question Approach
 ---
 

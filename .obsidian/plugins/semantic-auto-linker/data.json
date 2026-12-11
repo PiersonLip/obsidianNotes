@@ -90987,7 +90987,7 @@
       "path": "Class Notes/Stat207/Regularized Regression.md",
       "providerId": "local-fallback",
       "modelId": "local-fallback:hash-384:v1",
-      "mtime": 1796964819964,
+      "mtime": 1796965237911,
       "sourceText": "Regularized Regression\nRegularized Regression --- A fitted model which is very similar to linear regression, however it adds a penalty term which helps prevent over-fitting. Penalties --- Ridge λ · Σβ² Shrinks coefficients, but keeps all variables LASSO λ · Σ\\|β\\| Shrinks coefficents, but can shrink...",
       "summary": "Regularized Regression --- A fitted model which is very similar to linear regression, however it adds a penalty term which helps prevent over-fitting. Penalties --- Ridge λ · Σβ² Shrinks coefficients, but keeps all variables LASSO λ · Σ\\|β\\| Shrinks coefficents, but can shrink...",
       "embedding": [
@@ -91376,15 +91376,15 @@
         0.12234449004030198,
         0
       ],
-      "updatedAt": 1796964820711
+      "updatedAt": 1796965239011
     },
     "Class Notes/Stat207/K-Fold Cross-Validation.md": {
       "path": "Class Notes/Stat207/K-Fold Cross-Validation.md",
       "providerId": "local-fallback",
       "modelId": "local-fallback:hash-384:v1",
-      "mtime": 1796965146771,
-      "sourceText": "K-Fold Cross-Validation\nK-Fold Cross-Validation --- - Method for checking how good a model is at predicting by using chunks of test data. - Each chunk of data is a \"fold\" - Evaluate $R^2$ for each fold - Average them $\\rightarrow$ CV score for that $\\lambda$",
-      "summary": "K-Fold Cross-Validation --- - Method for checking how good a model is at predicting by using chunks of test data. - Each chunk of data is a \"fold\" - Evaluate $R^2$ for each fold - Average them $\\rightarrow$ CV score for that $\\lambda$",
+      "mtime": 1796965157572,
+      "sourceText": "K-Fold Cross-Validation\nK-Fold Cross-Validation --- - Method for checking how good a model is at predicting by using chunks of test data. - Each chunk of data is a \"fold\" - Evaluate $R^2$ for each fold - Average them $\\rightarrow$ CV score for that $\\lambda$ -",
+      "summary": "K-Fold Cross-Validation --- - Method for checking how good a model is at predicting by using chunks of test data. - Each chunk of data is a \"fold\" - Evaluate $R^2$ for each fold - Average them $\\rightarrow$ CV score for that $\\lambda$ -",
       "embedding": [
         0,
         0,
@@ -91771,7 +91771,7 @@
         0.016367582086643625,
         0
       ],
-      "updatedAt": 1796965148384
+      "updatedAt": 1796965158790
     }
   },
   "vaultAnalysisSnapshot": null,

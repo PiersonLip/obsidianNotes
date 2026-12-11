@@ -15,3 +15,18 @@ LASSO
 Shrinks coefficents, but can shrink *some to zero*, which means that it has feature selection
 ### Elastic Net 
 Mix of both
+
+## Question Approach
+---
+
+**Step 1 — Identify the goal:** Is the goal _prediction_ or _feature selection_ (identifying important variables)?
+
+**Step 2 — Check for correlated predictors:** Look at the correlation heatmap. High correlations between predictors → LASSO behaves unpredictably (picks one arbitrarily). Elastic Net handles this better.
+
+**Step 3 — Match method to situation:**
+
+- Want to keep all variables → **Ridge**
+- Want feature selection, low correlation → **LASSO**
+- Want feature selection, **high correlation** among predictors → **Elastic Net**
+
+**Step 4 — Choose λ via cross-validation:** Pick the λ with the **highest mean test-fold R²**

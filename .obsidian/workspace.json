@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Class Notes/Stat207/Null Simulation.md",
+                "file": "Dashboard/Home.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Null Simulation"
+              "title": "Home"
             }
           }
         ]
@@ -278,8 +278,8 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Class Notes/Stat207/Regularized Regression.md",
     "Class Notes/Stat207/Null Simulation.md",
+    "Class Notes/Stat207/Regularized Regression.md",
     "Class Notes/Stat207/K-Fold Cross-Validation.md",
     "Class Notes/Stat207/Lecture1.md",
     "Dashboard/Home.md",

@@ -5491,6 +5491,20 @@
         "charCountStart": 1868,
         "changes": [],
         "id": 346
+      },
+      {
+        "date": "2026-12-18",
+        "filePath": "Research/Paper Notes/Gaia Data Release 4 - Dormant black holes discovered in binaries (collaboration2026).md",
+        "wordCountStart": 1785,
+        "charCountStart": 13853,
+        "changes": [
+          {
+            "timeKey": "13:10",
+            "w": -1447,
+            "c": -11729
+          }
+        ],
+        "id": 347
       }
     ]
   }

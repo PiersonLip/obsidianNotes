@@ -39,6 +39,9 @@ tags:
 
 
 
+# Introduction
+---
+If the unseen companion has mass 2-3x that of the luminous one, and M > 3$M_{\odot}$, the unseen companion is predicted to be a BH.
 
 
 %% Import Date: 2026-12-18T13:12:48.753-06:00 %%

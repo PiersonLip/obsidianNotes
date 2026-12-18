@@ -89,8 +89,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 658.5078125,
-    "collapsed": true
+    "width": 658.5078125
   },
   "right": {
     "id": "1bcd45af517f7612",
@@ -278,11 +277,11 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Dashboard/Home.md",
     "Class Notes/Stat207/Null Simulation.md",
     "Class Notes/Stat207/Regularized Regression.md",
     "Class Notes/Stat207/K-Fold Cross-Validation.md",
     "Class Notes/Stat207/Lecture1.md",
-    "Dashboard/Home.md",
     "Research/Paper Notes/Isolated Black Holes in the Milky Way (luIsolatedBlackHoles2025).md",
     "Dashboard/_cache/apod-2026-11-23.json",
     "Astronomy/General Notes/Confidence Bands.md",

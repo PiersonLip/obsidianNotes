@@ -25,6 +25,10 @@ tags:
 
 ## Abstract
 
+**Context**. Stellar mass [[black hole|black holes]] (BHs) in binary systems provide key constraints on massive-star evolution and [[supernova]] mechanisms. The millions of binaries identified in [[Gaia]] [[DR4]] now offer an unprecedented opportunity to reveal dormant stellar mass BHs through their dynamical effect on luminous companion stars. 
+
+**Aims.** We present a list of Gaia DR4 binaries with robust orbits that may have dormant BH companions.
+
 
 **Methods**. We searched the different Gaia DR4 binary catalogues for binaries with highly significant orbits and massive unseen companions, with masses higher than 5 M⊙ and more than twice the mass of the luminous star, ruling out a main-sequence star as the unseen massive secondary.
 
@@ -33,18 +37,8 @@ tags:
 **Conclusions**. Gaia DR4 has increased the number of known binaries with dormant BHs by an order of magnitude, demonstrating the potential of Gaia to detect dormant BH. Although the detected BH sample is small, it is enough to suggest that the Milky Way might host 105 or more dormant BH binaries.
 
 
-## Zotero notes
 
 
-Comment: accepted for publication in A&A, part of the Gaia DR4 special issue
-
-
-## Annotations
-
-%% begin annotations %%
-
-
-%% end annotations %%
 
 
 %% Import Date: 2026-12-18T13:12:48.753-06:00 %%

@@ -34502,7 +34502,7 @@
       "path": "Astronomy/General Notes/black hole.md",
       "providerId": "local-fallback",
       "modelId": "local-fallback:hash-384:v1",
-      "mtime": 1784154038960,
+      "mtime": 1797621432310,
       "sourceText": "black hole\nBH --- A black hole. A point in space where the force of gravity is so strong that not even light can escape Singularity --- The mass \"in\" the BH is in the form of a singularity, i.e. a infinitely dense point. This was predicted by GR, however, it most likely isn't truly infin...",
       "summary": "BH --- A black hole. A point in space where the force of gravity is so strong that not even light can escape Singularity --- The mass \"in\" the BH is in the form of a singularity, i.e. a infinitely dense point. This was predicted by GR, however, it most likely isn't truly infin...",
       "embedding": [
@@ -34891,7 +34891,7 @@
         0.032678622705360705,
         0
       ],
-      "updatedAt": 1796966909786
+      "updatedAt": 1797621433594
     },
     "Astronomy/General Notes/antibiotic-index.md": {
       "path": "Astronomy/General Notes/antibiotic-index.md",
@@ -92172,7 +92172,7 @@
       "path": "Research/Paper Notes/Gaia Data Release 4 - Dormant black holes discovered in binaries (collaboration2026).md",
       "providerId": "local-fallback",
       "modelId": "local-fallback:hash-384:v1",
-      "mtime": 1797621240155,
+      "mtime": 1797621453037,
       "sourceText": "Gaia Data Release 4 - Dormant black holes discovered in binaries (collaboration2026)\nGaia Data Release 4: Dormant black holes discovered in binaries [@gaiaBHs2026] --- > [!info] Metadata > **Citekey:** collaboration2026 > **Year:** 2026 > **FirstAuthor:** Collaboration, Gaia> **Author:** Mazeh, T.> **Author:** Panuzzo, P.> **Author:** Holl, B.> **Author:** El-...",
       "summary": "Gaia Data Release 4: Dormant black holes discovered in binaries [@gaiaBHs2026] --- > [!info] Metadata > **Citekey:** collaboration2026 > **Year:** 2026 > **FirstAuthor:** Collaboration, Gaia> **Author:** Mazeh, T.> **Author:** Panuzzo, P.> **Author:** Holl, B.> **Author:** El-...",
       "embedding": [
@@ -92561,7 +92561,7 @@
         0.2300992068677375,
         -0.04484532106006949
       ],
-      "updatedAt": 1797621242087
+      "updatedAt": 1797621467398
     }
   },
   "vaultAnalysisSnapshot": null,

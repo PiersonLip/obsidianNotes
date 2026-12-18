@@ -7,6 +7,7 @@ aliases:
   - black hole
   - BH
   - BHs
+  - black holes
 ---
 
 # BH

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dashboard/Home.md",
+                "file": "Research/Paper Notes/Gaia Data Release 4 - Dormant black holes discovered in binaries (gaiaBHs2026).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "Gaia Data Release 4 - Dormant black holes discovered in binaries (gaiaBHs2026)"
             }
           }
         ]
@@ -278,9 +278,9 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Research/Paper Notes/Gaia Data Release 4 - Dormant black holes discovered in binaries (collaboration2026).md",
-    "Astronomy/General Notes/black hole.md",
     "Dashboard/Home.md",
+    "Research/Paper Notes/Gaia Data Release 4 - Dormant black holes discovered in binaries (gaiaBHs2026).md",
+    "Astronomy/General Notes/black hole.md",
     "Class Notes/Stat207/Null Simulation.md",
     "Class Notes/Stat207/Regularized Regression.md",
     "Class Notes/Stat207/K-Fold Cross-Validation.md",

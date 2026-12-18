@@ -3,7 +3,7 @@ category: paper
 citekey: gaiaBHs2026
 aliases:
   - collaboration2026
-  - "@gaiaBHs2026"
+  - gaiaBHs2026
 tags:
   - astro-notes/paper
 ---
@@ -37,11 +37,11 @@ tags:
 **Conclusions**. Gaia DR4 has increased the number of known binaries with dormant BHs by an order of magnitude, demonstrating the potential of Gaia to detect dormant BH. Although the detected BH sample is small, it is enough to suggest that the Milky Way might host 105 or more dormant BH binaries.
 
 
-
-
 # Introduction
 ---
-If the unseen companion has mass 2-3x that of the luminous one, and M > 3$M_{\odot}$, the unseen companion is predicted to be a BH.
+### Classification Method: 
+- If the unseen companion has mass 2-3x that of the luminous one, and M > 3$M_{\odot}$, the unseen companion is predicted to be a BH.
+- 
 
 
 %% Import Date: 2026-12-18T13:12:48.753-06:00 %%
